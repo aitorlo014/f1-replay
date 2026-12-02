@@ -1,0 +1,19 @@
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos descargados (se regeneran con el script)
+data/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
