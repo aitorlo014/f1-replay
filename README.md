@@ -51,7 +51,6 @@ f1-replay/
 ├── .gitignore              # ignora data/ y .venv/
 ├── data/
 │   ├── raw/                # lo descargado tal cual, sin tocar
-│   └── processed/          # datos limpios y alineados (Parquet)
 ├── notebooks/
 │   └── 01_exploracion.ipynb
 ├── src/
@@ -101,7 +100,7 @@ Descargar todos los datos de una sesión:
 python scripts/download_session.py --year 2024 --gp Monza
 ```
 
-Esto deja en `data/raw/` un fichero JSON por endpoint y en `data/processed/` los datos limpios en Parquet. Si los ficheros ya existen, no se vuelven a pedir a la API.
+Esto deja en `data/raw/` un fichero JSON por endpoint. Si los ficheros ya existen, no se vuelven a pedir a la API.
 
 Después, abre `notebooks/01_exploracion.ipynb` para cargar los datos y explorarlos.
 
